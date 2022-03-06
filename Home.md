@@ -1,5 +1,7 @@
 Welcome to the BlackListBox wiki!
 
+In this section you will find useful advanced information for the use of BlackListBox.
+
 ***
 
 ## BlackListBox Basic

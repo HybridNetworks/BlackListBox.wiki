@@ -6,7 +6,8 @@ In this section you will find useful advanced information for the use of BlackLi
 
 ## Table of contents
 
-* BlackListBox Basic: [Add new blacklists & File sites.json](https://github.com/HybridNetworks/BlackListBox/wiki/File-sites.json)
+* **BlackListBox Basic:** [Add new blacklists & File sites.json](https://github.com/HybridNetworks/BlackListBox/wiki/File-sites.json)
 Format of the JSON file used by BlackListBox to generate lists compatible with Mikrotik.
+* **Sites List:** [Complete list](https://github.com/HybridNetworks/BlackListBox/wiki/Sites-List) of sites with additional information: File Name, Mainteiner, Official URL & Comment.
 
 ***

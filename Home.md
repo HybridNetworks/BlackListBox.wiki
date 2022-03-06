@@ -8,8 +8,9 @@ In this section you will find useful advanced information for the use of BlackLi
 
 ## Table of contents
 
-* [File sites.json & Add new blacklists](https://github.com/HybridNetworks/BlackListBox/wiki/File-sites.json)
+* [Quick Start](https://github.com/HybridNetworks/BlackListBox/wiki/Quick-Start)
 * [Complete list](https://github.com/HybridNetworks/BlackListBox/wiki/Sites-List)
+* [File sites.json & Add new blacklists](https://github.com/HybridNetworks/BlackListBox/wiki/File-sites.json)
 
 
 ***

@@ -1,5 +1,5 @@
 
-| File Name                                        | Maintainer        | Oficinal URL   | Comment |
+| File Name                                        | Maintainer        | Official URL   | Comment |
 | ------------------------------------------------ | ----------------- | -------------- | ------------------------------------------------------------ |
 | HN-BLACKLIST-TOR-EXITS-NODES.rsc                 | Fission Relays | https://fissionrelays.net/ | TOR-EXITS-NODES |
 | HN-BLACKLIST-TOR-EXITS-NODES-IPv6.rsc            | Fission Relays | https://fissionrelays.net/ | TOR-EXITS-NODES-IPv6 |

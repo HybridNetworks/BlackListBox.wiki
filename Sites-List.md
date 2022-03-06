@@ -27,6 +27,6 @@
 | HN-BLACKLIST-COMPROMISEDIPS.rsc | Proofpoint Inc | https://proofpoint.com/ | EMERGINGTHREATS-COMPROMISED-IPS |
 | HN-BLACKLIST-CI-BADGUYS.rsc | CINS Army List IP | https://cinsscore.com/ | CI-BADGUYS-BLACKLIST |
 | HN-BLACKLIST-MIRAI-TRACKER.rsc | Mirai Tracker by zbetcheckin | https://mirai.security.gives/ | MIRAI-TRACKER | 
-| HN-BLACKLIST-RUTGERS-DROP.rsc | Rutgers | https://www.rutgers.edu/ | RUTGERS-DROP-ATTACKERS | 
+| HN-BLACKLIST-RUTGERS-DROP.rsc | Rutgers | https://rutgers.edu/ | RUTGERS-DROP-ATTACKERS | 
 | HN-BLACKLIST-TALOSINTELLIGENCE.rsc | Cisco Talos Intelligence Group | https://talosintelligence.com/ | TALOSINTELLIGENCE-IP-BLACKLIST | 
 | HN-BLACKLIST-DANGER-RULEZ.rsc | Daniel Gerzo | https://danger.rulez.sk/ | DANGER-RULEZ-IP-BRUTEFORCE |

@@ -1,3 +1,4 @@
+Complete list of sites with additional information:
 
 | File Name                                        | Maintainer        | Official URL   | Comment |
 | ------------------------------------------------ | ----------------- | -------------- | ------------------------------------------------------------ |

@@ -35,4 +35,4 @@ Values:
 * **subnet**: If the list has the netmask fixed in a different format specify the netmask (Example: "/24", "/21" & more).
 * **protocol**: Support for IPv4 and IPv6. If your list is IPv4, indicate that format, otherwise indicate IPv6. If your list has both IPv4 & IPv6 formats, create a list for each. Add to filename -IPv6.
 
-In case you need to add a new list to BlackListBox, do a fork main and send a pull request.
+In case you need to add a new list to BlackListBox, do a fork main and send a pull request. Please verify the file with [JSON Formatter](https://jsonformatter.curiousconcept.com/) respecting the **VALID format (RFC 8259)**.

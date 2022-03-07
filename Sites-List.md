@@ -31,3 +31,5 @@ Complete list of sites with additional information:
 | [HN-BLACKLIST-RUTGERS-DROP.rsc](https://raw.githubusercontent.com/HybridNetworks/BlackListBox/main/Mikrotik/HN-BLACKLIST-RUTGERS-DROP.rsc) | Rutgers | https://rutgers.edu/ | RUTGERS-DROP-ATTACKERS | 
 | [HN-BLACKLIST-TALOSINTELLIGENCE.rsc](https://raw.githubusercontent.com/HybridNetworks/BlackListBox/main/Mikrotik/HN-BLACKLIST-TALOSINTELLIGENCE.rsc) | Cisco Talos Intelligence Group | https://talosintelligence.com/ | TALOSINTELLIGENCE-IP-BLACKLIST | 
 | [HN-BLACKLIST-DANGER-RULEZ.rsc](https://raw.githubusercontent.com/HybridNetworks/BlackListBox/main/Mikrotik/HN-BLACKLIST-DANGER-RULEZ.rsc) | Daniel Gerzo | https://danger.rulez.sk/ | DANGER-RULEZ-IP-BRUTEFORCE |
+| [HN-BLACKLIST-PUSHING-INERTIA.rsc](https://raw.githubusercontent.com/HybridNetworks/BlackListBox/main/Mikrotik/HN-BLACKLIST-PUSHING-INERTIA.rsc) | Pushing Inertia | http://pushinginertia.com/ | PUSHING-INERTIA |
+| [HHN-BLACKLIST-BLOCKLIST-NET-UA.rsc](https://raw.githubusercontent.com/HybridNetworks/BlackListBox/main/Mikrotik/HN-BLACKLIST-BLOCKLIST-NET-UA.rsc) | BlockList.net.ua | https://blocklist.net.ua/ | BLOCKLIST-NET-UA |
